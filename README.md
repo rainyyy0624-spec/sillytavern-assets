@@ -1,0 +1,2 @@
+# sillytavern-assets
+sillytavern-assets
